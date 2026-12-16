@@ -1,0 +1,12 @@
+2 cuts ---> X, Y
+X < 1/2 ---> can be considered on any side
+1/2 < Y < X+1/2 ---> to satify condition of triangle (a+b > c)
+Range of 2nd cut = (X+1/2)-(1/2) = X
+P(valid 2nd cut | x = X) = X / 1 ---> b-a = 1 ( uniform distribution, probability density fn )
+P(X < x < X+dX) = f_X(x)*dX ---> ( f_X(x) = 1 = 1/b-a )
+P(X < x < X+dX) = dX 
+As x is between 0 to 1/2
+P1 = integration 0 to 1/2 x*dx
+P1 = 1/8
+As cut can be from left or right
+P = 2*P = 1/4
